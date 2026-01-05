@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat-UI</title>
+    <link rel="icon" type="image/png" href="https://cdn-icons-png.flaticon.com/512/5968/5968764.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <div class="chat-app">
+        <!-- Friends List Sidebar -->
+        <aside class="friends-sidebar">
+            <div class="sidebar-header">
+                <h2>Chats</h2>
+                <button class="new-chat-btn" aria-label="New chat">
+                    <svg viewBox="0 0 24 24" width="20" height="20">
+                        <path d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z"/>
+                    </svg>
+                </button>
+            </div>
+            
+            <div class="friends-list">
+                <!-- Friend 1 (Active) -->
+                <div class="friend-item active">
+                    <div class="friend-avatar">AS</div>
+                    <div class="friend-info">
+                        <div class="friend-name">Abi</div>
+                        <div class="friend-preview">Hey! Just finished that project...</div>
+                    </div>
+                    <div class="friend-status">
+                        <span class="online-dot"></span>
+                        <span class="time">2m</span>
+                    </div>
+                </div>
+
+                <!-- Friend 2 -->
+                <div class="friend-item">
+                    <div class="friend-avatar">DH</div>
+                    <div class="friend-info">
+                        <div class="friend-name">Dhilip</div>
+                        <div class="friend-preview">Working on the presentation...</div>
+                    </div>
+                    <div class="friend-status">
+                        <span class="time">10m</span>
+                    </div>
+                </div>
+
+                <!-- Friend 3 -->
+                <div class="friend-item">
+                    <div class="friend-avatar">AA</div>
+                    <div class="friend-info">
+                        <div class="friend-name">Aariya</div>
+                        <div class="friend-preview">Check out this new design...</div>
+                    </div>
+                    <div class="friend-status">
+                        <span class="time">1h</span>
+                    </div>
+                </div>
+
+                <!-- Friend 4 -->
+                <div class="friend-item">
+                    <div class="friend-avatar">HR</div>
+                    <div class="friend-info">
+                        <div class="friend-name">Harish</div>
+                        <div class="friend-preview">Great job on the UI! 👏</div>
+                    </div>
+                    <div class="friend-status">
+                        <span class="time">3h</span>
+                    </div>
+                </div>
+
+                <!-- Friend 5 -->
+                <div class="friend-item">
+                    <div class="friend-avatar">KH</div>
+                    <div class="friend-info">
+                        <div class="friend-name">Krishna</div>
+                        <div class="friend-preview">Need help with CSS Grid...</div>
+                    </div>
+                    <div class="friend-status">
+                        <span class="time">Yesterday</span>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Chat Screen -->
+        <div class="chat-screen">
+            <!-- Header with Contact Info -->
+            <header class="chat-header">
+                <button class="back-btn" aria-label="Back">
+                    <svg viewBox="0 0 24 24" width="24" height="24">
+                        <path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/>
+                    </svg>
+                </button>
+                <div class="contact-info">
+                    <div class="contact-avatar">AS</div>
+                    <div class="contact-details">
+                        <h2>Abi</h2>
+                        <span class="online-status">Online</span>
+                    </div>
+                </div>
+                <div class="header-actions">
+                    <button class="icon-btn" aria-label="Video call">
+                        <svg viewBox="0 0 24 24" width="22" height="22">
+                            <path d="M17 10.5V7c0-.83-.67-1.5-1.5-1.5H5c-.83 0-1.5.67-1.5 1.5v6c0 .83.67 1.5 1.5 1.5h10.5c.83 0 1.5-.67 1.5-1.5v-3.5h2v3c0 1.1-.9 2-2 2H5a2 2 0 0 1-2-2v-6a2 2 0 0 1 2-2h10.5c1.1 0 2 .9 2 2z"/>
+                        </svg>
+                    </button>
+                    <button class="icon-btn" aria-label="Call">
+                        <svg viewBox="0 0 24 24" width="22" height="22">
+                            <path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39-0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
+                        </svg>
+                    </button>
+                </div>
+            </header>
+
+            <!-- Messages Area -->
+            <main class="messages-container">
+                <div class="messages-wrapper">
+                    <!-- Contact Message 1 -->
+                    <div class="message received fade-in">
+                        <div class="avatar">AS</div>
+                        <div class="message-content">
+                            <div class="bubble">
+                                <p>Hey! Just finished that project presentation. How did yours go?</p>
+                            </div>
+                            <span class="timestamp">10:30 AM</span>
+                        </div>
+                    </div>
+
+                    <!-- User Message 1 -->
+                    <div class="message sent slide-up">
+                        <div class="message-content">
+                            <div class="bubble">
+                                <p>It went great! Got really good feedback from the professor. The UI design part impressed everyone 🔥</p>
+                            </div>
+                            <span class="timestamp">10:32 AM</span>
+                        </div>
+                    </div>
+
+                    <!-- Contact Message 2 -->
+                    <div class="message received fade-in">
+                        <div class="avatar">AS</div>
+                        <div class="message-content">
+                            <div class="bubble">
+                                <p>Nice! Working on any new UI projects? Need help with anything?</p>
+                            </div>
+                            <span class="timestamp">10:33 AM</span>
+                        </div>
+                    </div>
+
+                    <!-- User Message 2 -->
+                    <div class="message sent slide-up">
+                        <div class="message-content">
+                            <div class="bubble">
+                                <p>Actually yes! Just conveying where just i need a help..</p>
+                            </div>
+                            <span class="timestamp">10:35 AM</span>
+                        </div>
+                    </div>
+
+                    <!-- Typing Indicator -->
+                    <div class="typing-indicator fade-in">
+                        <div class="avatar">AS</div>
+                        <div class="typing-bubble">
+                            <div class="typing-dots">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </main>
+
+            <!-- Input Bar -->
+            <footer class="input-bar">
+                <button class="icon-btn" aria-label="Emoji">
+                    <svg viewBox="0 0 24 24" width="24" height="24">
+                        <path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm-5-6c.78 2.34 2.72 4 5 4s4.22-1.66 5-4H7z"/>
+                        <circle cx="15.5" cy="9.5" r="1.5"/>
+                        <circle cx="8.5" cy="9.5" r="1.5"/>
+                    </svg>
+                </button>
+                
+                <div class="input-wrapper">
+                    <input type="text" placeholder="Type a message..." disabled>
+                    <button class="attach-btn" aria-label="Attach">
+                        <svg viewBox="0 0 24 24" width="20" height="20">
+                            <path d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6zm2 14h-3v3h-2v-3H8v-2h3v-3h2v3h3v2zm-3-7V3.5L18.5 9H13z"/>
+                        </svg>
+                    </button>
+                </div>
+                
+                <button class="send-btn" aria-label="Send">
+                    <svg viewBox="0 0 24 24" width="24" height="24">
+                        <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/>
+                    </svg>
+                </button>
+            </footer>
+        </div>
+    </div>
+</body>
+</html>
